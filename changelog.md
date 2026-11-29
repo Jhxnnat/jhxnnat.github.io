@@ -4,6 +4,11 @@ description: list of changes to the website
 layout: index-layout.njk
 ---
 
+## 2026-11-29
+- centered content
+- smaller font
+- new to-do page
+
 ## 2026-10-22
 - new nice-websites links
 - a sidebar wow!
