@@ -11,4 +11,7 @@ layout: index-layout.njk
 - Better blog/post list ordering
 - Homepage images
 - CSS animations
+- font selection drop menu
+- light-dark theme switcher
+- languaje switch (automatic???)
 - CV (on different subdomain maybe?)

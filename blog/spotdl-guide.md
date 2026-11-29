@@ -7,6 +7,8 @@ layout: index-layout.njk
 
 # {{title}}
 
+{{ date | readableDate }}
+
 If you wanna easyly ~~download~~ get music with automatic metadata a nice option is to use [spotdl](https://spotdl.readthedocs.io/en/latest/).
 It uses [ytdlp](https://github.com/yt-dlp/yt-dlp) to download music and the SpotifyAPI to embed metadata into the files it downloads.
 I'm gonna explain how to use the web interface as well as some cli commands.

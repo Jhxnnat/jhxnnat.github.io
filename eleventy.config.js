@@ -12,6 +12,15 @@ export default async function(eleventyConfig) {
             collectionApi.getFilteredByTag(tag).sort(newestFirst)
         );
     }
+
+
+    eleventyConfig.addFilter("readableDate", (value, locale = "en-US") => {
+        if (!value) return "";
+        return new Intl.DateTimeFormat(locale, {
+            dateStyle: "long",
+            timeZone: "UTC",
+        }).format(new Date(value));
+    });
 };
 
 // This named export is optional
