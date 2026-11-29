@@ -5,6 +5,7 @@ layout: index-layout.njk
 ---
 
 ## 2026-11-29
+- auto dark/light mode with mediaquery
 - centered content
 - smaller font
 - new to-do page

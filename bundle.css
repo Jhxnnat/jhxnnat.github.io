@@ -3,16 +3,44 @@
     src: url('./static/fonts/terminal-grotesque.ttf') format('woff2');
 }
 
+
 :root {
     font-family: 'terminal-grotesque', sans-serif;
     font-size: 1.25em;
+    --background-0: #EEEEEE;
+    --background-1: #E4E4E4;
+    --background-2: #F7F7F7;
+    --text-0: black;
+    --border-0: black;
+    --link-0: blue;
+    --link-1: purple;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background-0: #080808;
+    --background-1: #181818;
+    --background-2: #383838;
+    --text-0: #CCCCCC;
+    --border-0: #787878;
+    --link-0: blue;
+    --link-1: purple;
+  }
 }
 
 body {
     display: flex;
     margin: 0 auto;
     max-width: 1000px;
-    background-color: #EEEEEE;
+    background-color: var(--background-0);
+    color: var(--text-0);
+}
+
+a:link {
+    color: var(--link-0);
+}
+a:visited {
+    color: var(--link-1);
 }
 
 .sidebar {
