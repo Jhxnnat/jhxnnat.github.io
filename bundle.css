@@ -105,15 +105,14 @@ pre {
 /* tablets */
 @media (max-width: 900px) {
     :root {
-        font-size: 1.125em;
+        font-size: 1.25em;
     }
 }
 
 /* phones */
 @media (max-width: 700px) {
     :root {
-        /* font-size: 1.0625em; */
-        font-size: 1.125em;
+        font-size: 1.25em;
     }
     .body-general { flex-direction: column; }
     .sidebar { 
@@ -133,9 +132,9 @@ pre {
 }
 
 /* small phones */
-@media (max-width: 380px) {
+@media (max-width: 400px) {
     :root {
-        font-size: 1em;
+        font-size: 1.25em;
     }
     .content {
         padding: 12px;
