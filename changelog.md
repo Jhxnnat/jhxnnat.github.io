@@ -1,10 +1,11 @@
 ---
 title: changelog
 description: list of changes to the website
-layout: index-layout.njk
+layout: index-layout.html
 ---
 
 ## 2026-11-29
+- 404 page
 - auto dark/light mode with mediaquery
 - centered content
 - smaller font

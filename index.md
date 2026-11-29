@@ -1,6 +1,6 @@
 ---
 title: Home
-layout: index-layout.njk
+layout: index-layout.html
 ---
 
 Hi, I'm Jhona. If I feel like, I'll post something here.

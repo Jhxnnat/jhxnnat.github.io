@@ -1,4 +1,4 @@
 +++
 title: Mis Blogs
-layout: index-layout.njk
+layout: index-layout.html
 +++

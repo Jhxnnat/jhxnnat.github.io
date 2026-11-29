@@ -28,7 +28,8 @@ export const config = {
     dir: {
         //input: ".",
         output: "_site"
-    }
+    },
+    htmlTemplateEngine: "njk"
 };
 
 

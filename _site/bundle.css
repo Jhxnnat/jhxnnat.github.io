@@ -29,6 +29,12 @@
 }
 
 body {
+    margin: 0;
+    background-color: var(--background-0);
+    color: var(--text-0);
+}
+
+.body-general {
     display: flex;
     margin: 0 auto;
     max-width: 1000px;
@@ -50,9 +56,21 @@ a:visited {
 .sidebar a {
     display: block;
     padding: 8px;
+    text-align: end;
 }
 
 .content {
     padding: 12px;
     max-width: 800px;
+}
+
+.center-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 24px;
+    text-align: center;
 }

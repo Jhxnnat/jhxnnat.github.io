@@ -1,7 +1,7 @@
 ---
 title: Now
 description: What I'm up to now
-layout: index-layout.njk
+layout: index-layout.html
 ---
 
 *{{description}}*

@@ -1,6 +1,6 @@
 ---
 title: Links
-layout: index-layout.njk
+layout: index-layout.html
 ---
 
 Sometimes I will put a bunch of links here.

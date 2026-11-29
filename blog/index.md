@@ -1,6 +1,6 @@
 ---
 title: Blogs
-layout: index-layout.njk
+layout: index-layout.html
 ---
 
 ## {{title}} Posts

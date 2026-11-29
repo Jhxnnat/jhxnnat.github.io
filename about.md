@@ -1,6 +1,6 @@
 ---
 title: About
-layout: index-layout.njk
+layout: index-layout.html
 ---
 
 # {{title}}

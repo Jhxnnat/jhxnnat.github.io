@@ -2,7 +2,7 @@
 title: Nice Websites
 date: 2026-10-21
 tags: links
-layout: index-layout.njk
+layout: index-layout.html
 ---
 
 # {{title}}
