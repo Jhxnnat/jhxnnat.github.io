@@ -1,6 +1,10 @@
 @font-face {
     font-family: 'terminal-grotesque';
-    src: url('./static/fonts/terminal-grotesque.ttf') format('woff2');
+    src: url('./static/fonts/terminal-grotesque.ttf') format('truetype');
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
 }
 
 :root {
@@ -28,7 +32,8 @@
 }
 
 html {
-    --webkit-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 body {
@@ -93,11 +98,22 @@ pre {
     max-width: 100%;
     overflow-x: auto;
     padding: .5rem;
-    background: var(background-1);
+    background: var(--background-1);
+    font-size: .8em;
+}
+
+/* tablets */
+@media (max-width: 900px) {
+    :root {
+        font-size: 1.125em;
+    }
 }
 
 /* phones */
 @media (max-width: 700px) {
+    :root {
+        font-size: 1.0625em;
+    }
     .body-general { flex-direction: column; }
     .sidebar { 
         display: flex;
@@ -115,9 +131,12 @@ pre {
     }
 }
 
-/* tablets */
-@media (max-width: 900px) {
+/* small phones */
+@media (max-width: 380px) {
     :root {
-        font-size: 1.125em;
+        font-size: 1em;
+    }
+    .content {
+        padding: 12px;
     }
 }
