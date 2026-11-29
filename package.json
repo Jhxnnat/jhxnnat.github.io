@@ -4,7 +4,8 @@
   "description": "Made with [Eleventy](https://www.11ty.dev/)",
   "main": "eleventy.config.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build-ghpages": "npx @11ty/eleventy"
   },
   "repository": {
     "type": "git",
