@@ -8,8 +8,9 @@ layout: index-layout.html
 
 - Adaptative design
 - ~~404 page~~
-- Better blog/post list ordering
+- ~~Better blog/post list ordering~~
 - Homepage images
+- ~~That minecraft post images~~
 - CSS animations
 - font selection drop menu
 - light-dark theme switcher

@@ -2,7 +2,7 @@
 
 export default async function(eleventyConfig) {
     eleventyConfig.addPassthroughCopy("bundle.css");
-    eleventyConfig.addPassthroughCopy("static/fonts/terminal-grotesque.ttf");
+    eleventyConfig.addPassthroughCopy("static");
 
     const newestFirst = (a, b) => 
         (b.date - a.date) || a.inputPath.localeCompare(b.inputPath);
