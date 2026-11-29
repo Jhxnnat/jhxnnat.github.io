@@ -10,4 +10,5 @@ layout: index-layout.njk
 - 404 page
 - Better blog/post list ordering
 - Homepage images
-
+- CSS animations
+- CV (on different subdomain maybe?)

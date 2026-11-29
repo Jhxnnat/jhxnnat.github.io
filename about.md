@@ -12,7 +12,7 @@ My interest are technology (specially ethical tech, let it be hardware or softwa
 - I was a music student some years ago and thanks to that I learned to play several instruments. Even tho my skill have been degrading over time (a lot), I can still play some instruments like Clarinet, Sax, and a bunch of other instruments.
 - I like to play videogames, specially Minecraft, one of my favorite videogames.
 - I love to read about technical stuff.
-- [GNOME](https://wwww.gnome.org) is my favorite ui ever of all operating systems.
+- [GNOME](https://www.gnome.org) is my favorite ui ever of all operating systems.
 - I have an obsession with finding the perfect laptop... one day.
 - My favorite song and music group changes at least once a month.
 - I use to collect lots links and content from the web.

@@ -1,7 +1,7 @@
 ---
 title: How to use spotdl
 date: 2026-11-29
-tags: blog, guide
+tags: blog
 layout: index-layout.njk
 ---
 
