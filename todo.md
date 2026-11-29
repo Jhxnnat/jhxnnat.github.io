@@ -6,7 +6,7 @@ layout: index-layout.html
 
 *{{description}}*
 
-- Adaptative design
+- ~~Adaptative design~~
 - ~~404 page~~
 - ~~Better blog/post list ordering~~
 - Homepage images
