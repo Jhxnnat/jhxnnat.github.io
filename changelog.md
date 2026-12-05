@@ -4,6 +4,10 @@ description: list of changes to the website
 layout: index-layout.html
 ---
 
+## 2026-12-05
+- new font: Bricolage Grotesque
+- new post list styles
+
 ## 2026-11-29
 - 404 page
 - auto dark/light mode with mediaquery

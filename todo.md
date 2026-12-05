@@ -16,3 +16,8 @@ layout: index-layout.html
 - light-dark theme switcher
 - languaje switch (automatic???)
 - CV (on different subdomain maybe?)
+- pages: nice stuff
+    - word counter
+    - tags
+    - link back to the main category
+- rss feed

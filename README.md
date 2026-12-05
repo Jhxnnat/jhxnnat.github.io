@@ -4,4 +4,6 @@ Made with [Eleventy](https://www.11ty.dev/)
 
 # Acknowledgments
 
-Beautiful font by [velvetyne](https://velvetyne.fr): https://velvetyne.fr/fonts/terminal-grotesque/
+Beautiful fonts used: 
+- Terminal Grotesque by [velvetyne](https://velvetyne.fr): https://velvetyne.fr/fonts/terminal-grotesque/
+- Bricolage Grotesque by [ateliertriay](https://github.com/ateliertriay): https://ateliertriay.github.io/bricolage/

@@ -1,0 +1,10 @@
+---
+title: Minecraft
+layout: index-layout.html
+---
+
+{% from "post-list.njk" import postList %}
+
+{{ content | safe }}
+
+{{ postList(collections.minecraft, "blog-list") }}

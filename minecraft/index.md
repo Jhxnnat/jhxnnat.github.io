@@ -1,11 +1,9 @@
 ---
 title: Minecraft
-layout: index-layout.html
+layout: videogames-layout.html
 ---
 
-## {{title}} Post
+## {{title}} Posts
 
-{%- for post in collections.minecraft %}
-- [{{ post.data.title }}]({{ post.url}})
-{%- endfor %}
+minecraft :)
 
