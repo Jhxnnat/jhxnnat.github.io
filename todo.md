@@ -21,3 +21,11 @@ layout: index-layout.html
     - tags
     - link back to the main category
 - rss feed
+- simplify: blog/minecarft etc... -> writtin, and use visual tags
+- listening now stuff???
+- blogroll: https://indieweb.org/blogroll
+- antilibrary page
+- favicon
+- sidenotes: https://gwern.net/sidenote
+- sidebar header
+- a page realing bugs I find in software I use day to day
