@@ -1,6 +1,6 @@
 ---
-title: Blogs
+title: Posts
 layout: blog-layout.html
 ---
 
-cool stuff
+cool stuff (?

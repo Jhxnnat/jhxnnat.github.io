@@ -20,7 +20,7 @@ layout: index-layout.html
     - word counter
     - tags
     - link back to the main category
-- rss feed
+- rss/atom feed
 - simplify: blog/minecarft etc... -> writtin, and use visual tags
 - listening now stuff???
 - blogroll: https://indieweb.org/blogroll
@@ -28,4 +28,5 @@ layout: index-layout.html
 - favicon
 - sidenotes: https://gwern.net/sidenote
 - sidebar header
-- a page realing bugs I find in software I use day to day
+- a page about bugs I find in software I use day to day???
+- clean blog-list stuff (since it was moved to "posts")

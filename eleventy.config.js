@@ -7,12 +7,11 @@ export default async function(eleventyConfig) {
     const newestFirst = (a, b) => 
         (b.date - a.date) || a.inputPath.localeCompare(b.inputPath);
 
-    for (const tag of ["blog", "links", "minecraft", "guide"]) {
+    for (const tag of ["posts", "links"]) {
         eleventyConfig.addCollection(tag, (collectionApi) =>
             collectionApi.getFilteredByTag(tag).sort(newestFirst)
         );
     }
-
 
     eleventyConfig.addFilter("readableDate", (value, locale = "en-US") => {
         if (!value) return "";

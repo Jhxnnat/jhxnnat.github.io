@@ -1,7 +1,7 @@
 ---
 title: A blog that inspired me to create this one
 date: 2026-05-09
-tags: blog
+tags: posts
 layout: index-layout.html
 ---
 

@@ -8,32 +8,16 @@ layout: index-layout.html
 
 # Personal Projects
 
-things done out of curiosity...
+things done out of curiosity:
 
-## ReD
-
-loremp....
-
-## strlib
-
-loremp...
-
-## Wallabag-Sync Obsidian plugin
-
-cool...
-
----
+- A toy text editor I made. [ReD](https://github.com/jhxnnat/red)
+- C string library inpired by sds. [strlib](https://github.com/jhxnnat/strlib)
+- An Obsidian plugin to Sync wallabag annotations into the vault notes. [obsidian-wallabag-sync](https://github.com/jhxnnat/obsidian-wallabag-sync)
+- [This website](https://github.com/jhxnnat/website)
 
 # Academic Projects
 
-Related to study
+- A web plarform to manage Capstone Projects at the Uni I study. [Capstone Hub](https://github.com/ISCOUTB/CapstoneHUB/)
+- End to end data platform with lambda architecture in Aazure. [Data-Lake-Azure](https://github.com/Jhxnnat/Data-Lake-Azure/)
 
-## CapstoneHUB
-
-loremp...
-
-
-## Infra, Azure Data-Lake
-
-loremp...
 

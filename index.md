@@ -5,19 +5,10 @@ templateEngineOverride: njk,md
 ---
 {% from "post-list.njk" import postList %}
 
-Hi, I'm Jhona. If I feel like, I'll post something here.
+Hi, I'm Jhona. If I feel like, I'll post something here. My interest are technology, programming, the linux desktop and servers, minecraft building, and mistery stuff.
 
 ---
 
-**Things I've made or been working on lately:**
+## Recent things
 
-- [A toy text editor I made](https://github.com/jhxnnat/red)
-- [C string library inpired by sds](https://github.com/jhxnnat/strlib)
-- [This website](https://github.com/jhxnnat/website)
-- [Some Obsidian Plugin](https://github.com/jhxnnat/obsidian-wallabag-sync)
-
----
-
-## Blogs
-
-{{ postList(collections.blog, "blog-list") }}
+{{ postList(collections.posts, "blog-list") }}
