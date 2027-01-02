@@ -1,6 +1,6 @@
 ---
 title: Posts
-layout: blog-layout.html
+layout: posts-layout.html
 ---
 
 cool stuff (?

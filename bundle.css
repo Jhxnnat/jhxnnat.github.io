@@ -35,7 +35,7 @@
     --text-1: black;
     --text-2: #585858;
     --border-0: #787878;
-    --link-0: rgba(100, 100, 200, 100);    
+    --link-0: rgba(100, 100, 200, 100);
     --link-1: rgba(150, 100, 200, 100);
   }
 }
@@ -52,7 +52,10 @@ body {
 }
 
 .body-general {
-    /*display: flex;*/
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
     margin: 0 auto;
     max-width: 1000px;
     background-color: var(--background-0);
@@ -90,6 +93,7 @@ a:hover {
 }
 
 .content {
+    flex: 1;
     padding: 12px;
     max-width: 800px;
     margin: 0 auto;
@@ -115,6 +119,14 @@ a:hover {
     min-height: 100dvh;
     padding: 24px;
     text-align: center;
+}
+
+.avatar {
+    width: 160px;
+    height: 160px;
+    border-radius: 15px;
+    object-fit: cover;
+    margin-bottom: 1rem;
 }
 
 pre {
@@ -199,4 +211,3 @@ pre {
 .footer a {
     color: var(--text-2);
 }
-

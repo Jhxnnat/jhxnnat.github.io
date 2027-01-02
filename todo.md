@@ -25,8 +25,12 @@ layout: index-layout.html
 - listening now stuff???
 - blogroll: https://indieweb.org/blogroll
 - antilibrary page
-- favicon
+- ~~favicon~~
 - sidenotes: https://gwern.net/sidenote
-- sidebar header
 - a page about bugs I find in software I use day to day???
-- clean blog-list stuff (since it was moved to "posts")
+- ~~clean blog-list stuff (since it was moved to "posts")~~
+- music section 
+  - on index: last week most listened from lasfm/tealfm
+  - on its own page, way more info, every scrobble info
+  - all of this generated via a script to it is static
+- home page avatar
