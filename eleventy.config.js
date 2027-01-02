@@ -1,8 +1,19 @@
 // 11ty config
 
+import { readFileSync } from "node:fs";
+
 export default async function(eleventyConfig) {
     eleventyConfig.addPassthroughCopy("bundle.css");
     eleventyConfig.addPassthroughCopy("static");
+
+    eleventyConfig.addGlobalData("music", () => {
+        try {
+            return JSON.parse(readFileSync("static/data/music.json", "utf8"));
+        } catch {
+            return null;
+        }
+    });
+    eleventyConfig.addWatchTarget("static/data/music.json");
 
     const newestFirst = (a, b) => 
         (b.date - a.date) || a.inputPath.localeCompare(b.inputPath);

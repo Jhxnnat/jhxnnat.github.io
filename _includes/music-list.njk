@@ -1,0 +1,11 @@
+{% macro musicList(music) %}
+    {%- if music -%}
+        <div class="music-lists">
+                <ul class="music-list">
+                {%- for track in music.top_tracks.slice(0, 5) %}
+                    <li>{{ track.track }} - {{ track.artists | join(", ") }}</li>
+                {%- endfor %}
+            </ul>
+        </div>
+    {%- endif -%}
+{% endmacro %}

@@ -4,6 +4,8 @@ layout: index-layout.html
 templateEngineOverride: njk,md
 ---
 
+{% from "music-list.njk" import musicList %}
+
 # {{title}}
 
 #### **[Warning: WIP website]**
@@ -28,3 +30,9 @@ Hi, I'm Jhona. If I feel like, I'll post something here. My interest are linux, 
 - tangled: [@jhx.homes](https://tangled.org/jhx.homes)
 - bluesky: [@jhx.homes](https://bsky.app/profile/jhx.homes)
 - fedi: [@jhxnnat@mastodon.social](https://mastodon.social/@jhxnnat)
+
+---
+
+## Weekly Top Tracks
+
+{{ musicList(music) }}

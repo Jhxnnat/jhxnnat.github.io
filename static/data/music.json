@@ -1,0 +1,145 @@
+{
+  "top_artists": [
+    {
+      "artist": "Billie Eilish",
+      "plays": 25,
+      "seconds": 5745.0
+    },
+    {
+      "artist": "Thundercat",
+      "plays": 8,
+      "seconds": 1077.0
+    },
+    {
+      "artist": "Kali Uchis",
+      "plays": 6,
+      "seconds": 1124.0
+    },
+    {
+      "artist": "Tame Impala",
+      "plays": 5,
+      "seconds": 1523.0
+    },
+    {
+      "artist": "Hiatus Kaiyote",
+      "plays": 5,
+      "seconds": 1323.0
+    },
+    {
+      "artist": "Tyler, The Creator",
+      "plays": 5,
+      "seconds": 920.0
+    },
+    {
+      "artist": "Mac DeMarco",
+      "plays": 5,
+      "seconds": 865.0
+    },
+    {
+      "artist": "Bruno Mars",
+      "plays": 4,
+      "seconds": 882.0
+    },
+    {
+      "artist": "NAFTA",
+      "plays": 3,
+      "seconds": 731.0
+    },
+    {
+      "artist": "Childish Gambino",
+      "plays": 1,
+      "seconds": 327.0
+    }
+  ],
+  "top_tracks": [
+    {
+      "artists": [
+        "Tame Impala"
+      ],
+      "plays": 1,
+      "seconds": 433.0,
+      "track": "One More Hour"
+    },
+    {
+      "artists": [
+        "Billie Eilish"
+      ],
+      "plays": 1,
+      "seconds": 343.0,
+      "track": "BLUE"
+    },
+    {
+      "artists": [
+        "Billie Eilish"
+      ],
+      "plays": 1,
+      "seconds": 334.0,
+      "track": "L’AMOUR DE MA VIE"
+    },
+    {
+      "artists": [
+        "Hiatus Kaiyote"
+      ],
+      "plays": 1,
+      "seconds": 330.0,
+      "track": "Stone Or Lavender"
+    },
+    {
+      "artists": [
+        "Childish Gambino"
+      ],
+      "plays": 1,
+      "seconds": 327.0,
+      "track": "Redbone"
+    },
+    {
+      "artists": [
+        "Tame Impala"
+      ],
+      "plays": 1,
+      "seconds": 327.0,
+      "track": "Tomorrow's Dust"
+    },
+    {
+      "artists": [
+        "Billie Eilish"
+      ],
+      "plays": 1,
+      "seconds": 303.0,
+      "track": "CHIHIRO"
+    },
+    {
+      "artists": [
+        "Thundercat; Pedro Martins"
+      ],
+      "plays": 1,
+      "seconds": 303.0,
+      "track": "It Is What It Is"
+    },
+    {
+      "artists": [
+        "Hiatus Kaiyote"
+      ],
+      "plays": 1,
+      "seconds": 300.0,
+      "track": "Swamp Thing"
+    },
+    {
+      "artists": [
+        "Billie Eilish"
+      ],
+      "plays": 1,
+      "seconds": 299.0,
+      "track": "Happier Than Ever"
+    }
+  ],
+  "total_listen_seconds": 16798.0,
+  "total_plays": 78,
+  "unique_albums": 28,
+  "unique_artists": 21,
+  "unique_tracks": 78,
+  "window": {
+    "from": "2026-12-26T04:29:28Z",
+    "to": "2027-01-02T04:29:28Z"
+  }
+}

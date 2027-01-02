@@ -7,6 +7,9 @@ layout: index-layout.html
 ## 2027-01-01
 - add footer
 - update some pages
+- header styles
+- new colors (just for links)
+- music data (most unused for now)
 
 ## 2026-12-05
 - new font: Bricolage Grotesque
