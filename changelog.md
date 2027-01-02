@@ -4,6 +4,10 @@ description: list of changes to the website
 layout: index-layout.html
 ---
 
+## 2027-01-01
+- add footer
+- update some pages
+
 ## 2026-12-05
 - new font: Bricolage Grotesque
 - new post list styles
