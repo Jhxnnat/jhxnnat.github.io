@@ -2,8 +2,6 @@
 title: Story of my (now gone) Minecraft Forever World
 date: 2026-05-10
 author: Jhona
-description: In December of 2025, some friends of mine, *Mono* and *Luencaro*, came to visit to the town. As always, we started the classic ephemeral Minecarft server that has a expiration date before it's been created. Normally the server would just last as long as the visit duration, but this time we were discussing about actually making this our forever world.
-
 tags: posts
 layout: index-layout.html
 ---

@@ -3,16 +3,7 @@
 {%- for post in posts %}
   <li class="post-list-item">
     <a href="{{ post.url }}">
-        <div>
-            <h2 class="post-list-item-heading">{{ post.data.title }}</h2>
-            {%- if post.data.date %}
-            <time>{{ post.data.date | readableDate }}</time>
-            {%- endif %}
-            <br/>
-            {%- if post.data.description %}
-            <span class="post-list-item-desc">{{ post.data.description }}</span>
-            {%- endif %}
-        </div>
+        <h3 class="post-list-item-heading">{% if post.data.date %}<time>{{ post.data.date | isoDate }}</time> - {% endif %}{{ post.data.title }}</h3>
     </a>
   </li>
 {%- endfor %}

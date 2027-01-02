@@ -14,12 +14,10 @@ title: Index
     </head>
     <body class="body-general">
         <div class="header">
-            <a href="/">Home</a>
-            <a href="/posts">Posts</a>
-            <a href="/projects">Projects</a>
-            <a href="/links">Links</a>
-
-            <a href="/about">About</a>
+            <a href="/"{% if page.url == "/" %} class="active"{% endif %}>Home</a>
+            <a href="/posts"{% if page.url.startsWith("/posts") %} class="active"{% endif %}>Posts</a>
+            <a href="/projects"{% if page.url.startsWith("/projects") %} class="active"{% endif %}>Projects</a>
+            <a href="/links"{% if page.url.startsWith("/links") %} class="active"{% endif %}>Links</a>
         </div>
         <article class="content">
             {{ content | safe }}
